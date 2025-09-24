@@ -1,11 +1,11 @@
 {
   "name": "SOS Telas de Proteção",
   "short_name": "SOS Telas",
-  "description": "Instalação de redes de proteção com 5 anos de garantia. Qualidade e segurança certificadas para sua casa ou empresa.",
+  "description": "Instalação de telas de proteção para janelas e sacadas em Ribeirão Preto. Segurança para crianças e pets.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#ff6b35",
+  "theme_color": "#d92828",
   "orientation": "portrait-primary",
   "icons": [
     {
@@ -24,5 +24,31 @@
   "categories": ["business", "utilities"],
   "lang": "pt-BR",
   "scope": "/",
-  "prefer_related_applications": false
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Fale conosco via WhatsApp",
+      "url": "/#contato",
+      "icons": [
+        {
+          "src": "whatsapp-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Serviços",
+      "short_name": "Serviços",
+      "description": "Conheça nossos serviços",
+      "url": "/#servicos",
+      "icons": [
+        {
+          "src": "services-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
 }

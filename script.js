@@ -2,10 +2,9 @@
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
 const navLinks = document.querySelectorAll('.nav-link');
-const tabButtons = document.querySelectorAll('.tab-button');
-const tabContents = document.querySelectorAll('.tab-content');
 const contactForm = document.getElementById('contactForm');
 const whatsappFloat = document.querySelector('.whatsapp-float');
+const faqItems = document.querySelectorAll('.faq-item');
 
 // Mobile Navigation Toggle
 hamburger.addEventListener('click', () => {
@@ -40,18 +39,22 @@ navLinks.forEach(link => {
     });
 });
 
-// Gallery Tabs Functionality
-tabButtons.forEach(button => {
-    button.addEventListener('click', () => {
-        const tabId = button.getAttribute('data-tab');
+// FAQ Toggle Functionality
+faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    
+    question.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
         
-        // Remove active class from all buttons and contents
-        tabButtons.forEach(btn => btn.classList.remove('active'));
-        tabContents.forEach(content => content.classList.remove('active'));
+        // Close all FAQ items
+        faqItems.forEach(faqItem => {
+            faqItem.classList.remove('active');
+        });
         
-        // Add active class to clicked button and corresponding content
-        button.classList.add('active');
-        document.getElementById(tabId).classList.add('active');
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+            item.classList.add('active');
+        }
     });
 });
 
@@ -61,11 +64,18 @@ contactForm.addEventListener('submit', (e) => {
     
     const formData = new FormData(contactForm);
     const nome = formData.get('nome');
-    const whatsapp = formData.get('whatsapp');
-    const servico = formData.get('servico');
+    const telefone = formData.get('telefone');
+    const mensagem = formData.get('mensagem') || 'Gostaria de solicitar um orçamento para telas de proteção.';
     
     // Create WhatsApp message
-    const message = `Olá! Meu nome é ${nome} e gostaria de solicitar um orçamento para ${servico}. Meu WhatsApp: ${whatsapp}`;
+    const message = `Olá! Meu nome é ${nome} e gostaria de solicitar um orçamento para telas de proteção.
+
+📱 Meu telefone: ${telefone}
+
+💬 Mensagem: ${mensagem}
+
+Obrigado!`;
+    
     const whatsappUrl = `https://wa.me/5516991020273?text=${encodeURIComponent(message)}`;
     
     // Open WhatsApp
@@ -107,7 +117,7 @@ const observer = new IntersectionObserver((entries) => {
 
 // Observe elements for animation
 document.addEventListener('DOMContentLoaded', () => {
-    const animatedElements = document.querySelectorAll('.service-card, .feature-item, .gallery-item');
+    const animatedElements = document.querySelectorAll('.service-card, .benefit-item, .testimonial-card');
     animatedElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';
@@ -120,20 +130,21 @@ document.addEventListener('DOMContentLoaded', () => {
 whatsappFloat.addEventListener('click', () => {
     // Analytics tracking (if needed)
     console.log('WhatsApp float button clicked');
+    trackEvent('WhatsApp', 'Click', 'Float Button');
 });
 
 // Form validation
 function validateForm(form) {
-    const inputs = form.querySelectorAll('input[required], select[required]');
+    const inputs = form.querySelectorAll('input[required], textarea[required]');
     let isValid = true;
     
     inputs.forEach(input => {
         if (!input.value.trim()) {
             isValid = false;
-            input.style.borderColor = '#e74c3c';
-            input.style.boxShadow = '0 0 0 2px rgba(231, 76, 60, 0.2)';
+            input.style.borderColor = '#dc3545';
+            input.style.boxShadow = '0 0 0 3px rgba(220, 53, 69, 0.1)';
         } else {
-            input.style.borderColor = '#e0e0e0';
+            input.style.borderColor = '#e9ecef';
             input.style.boxShadow = 'none';
         }
     });
@@ -142,10 +153,12 @@ function validateForm(form) {
 }
 
 // Phone number formatting
-document.getElementById('whatsapp').addEventListener('input', (e) => {
+document.getElementById('telefone').addEventListener('input', (e) => {
     let value = e.target.value.replace(/\D/g, '');
-    if (value.length >= 10) {
+    if (value.length >= 11) {
         value = value.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+    } else if (value.length >= 10) {
+        value = value.replace(/(\d{2})(\d{4})(\d{4})/, '($1) $2-$3');
     } else if (value.length >= 6) {
         value = value.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
     } else if (value.length >= 2) {
@@ -170,7 +183,7 @@ function showNotification(message, type = 'info') {
         position: fixed;
         top: 20px;
         right: 20px;
-        background: ${type === 'success' ? '#27ae60' : '#3498db'};
+        background: ${type === 'success' ? '#28a745' : '#007bff'};
         color: white;
         padding: 1rem 1.5rem;
         border-radius: 8px;
@@ -179,6 +192,7 @@ function showNotification(message, type = 'info') {
         transform: translateX(400px);
         transition: transform 0.3s ease;
         max-width: 300px;
+        font-family: 'Inter', sans-serif;
     `;
     
     document.body.appendChild(notification);
@@ -192,7 +206,9 @@ function showNotification(message, type = 'info') {
     setTimeout(() => {
         notification.style.transform = 'translateX(400px)';
         setTimeout(() => {
-            document.body.removeChild(notification);
+            if (document.body.contains(notification)) {
+                document.body.removeChild(notification);
+            }
         }, 300);
     }, 4000);
 }
@@ -232,7 +248,7 @@ scrollToTopBtn.style.cssText = `
     right: 30px;
     width: 50px;
     height: 50px;
-    background: var(--primary-color);
+    background: #d92828;
     color: white;
     border: none;
     border-radius: 50%;
@@ -242,6 +258,7 @@ scrollToTopBtn.style.cssText = `
     transition: all 0.3s ease;
     z-index: 999;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 1.2rem;
 `;
 
 scrollToTopBtn.addEventListener('click', scrollToTop);
@@ -286,12 +303,9 @@ document.addEventListener('keydown', (e) => {
         navMenu.classList.remove('active');
     }
     
-    // Tab navigation for gallery
-    if (e.key === 'Tab' && e.target.classList.contains('tab-button')) {
-        const activeIndex = Array.from(tabButtons).indexOf(e.target);
-        if (activeIndex !== -1) {
-            tabButtons[activeIndex].click();
-        }
+    // Enter key on FAQ questions
+    if (e.key === 'Enter' && e.target.classList.contains('faq-question')) {
+        e.target.click();
     }
 });
 
@@ -312,6 +326,14 @@ if ('serviceWorker' in navigator) {
 function trackEvent(category, action, label) {
     // Google Analytics or other tracking code would go here
     console.log(`Event tracked: ${category} - ${action} - ${label}`);
+    
+    // Example Google Analytics 4 tracking
+    if (typeof gtag !== 'undefined') {
+        gtag('event', action, {
+            event_category: category,
+            event_label: label
+        });
+    }
 }
 
 // Track important interactions
@@ -321,8 +343,18 @@ document.querySelectorAll('.cta-button, .hero-cta').forEach(button => {
     });
 });
 
-whatsappFloat.addEventListener('click', () => {
-    trackEvent('WhatsApp', 'Click', 'Float Button');
+// Track WhatsApp clicks
+document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+    link.addEventListener('click', () => {
+        trackEvent('WhatsApp', 'Click', 'Link');
+    });
+});
+
+// Track phone clicks
+document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+    link.addEventListener('click', () => {
+        trackEvent('Phone', 'Click', 'Call');
+    });
 });
 
 // Initialize everything when DOM is loaded
@@ -334,6 +366,9 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Initialize tooltips or other interactive elements
     initializeTooltips();
+    
+    // Initialize form enhancements
+    initializeFormEnhancements();
 });
 
 // Tooltip functionality
@@ -359,6 +394,7 @@ function showTooltip(e) {
         font-size: 14px;
         z-index: 1000;
         pointer-events: none;
+        font-family: 'Inter', sans-serif;
     `;
     
     document.body.appendChild(tooltip);
@@ -376,3 +412,106 @@ function hideTooltip(e) {
         e.target.tooltipElement = null;
     }
 }
+
+// Form enhancements
+function initializeFormEnhancements() {
+    const formInputs = document.querySelectorAll('input, textarea');
+    
+    formInputs.forEach(input => {
+        // Add focus/blur effects
+        input.addEventListener('focus', (e) => {
+            e.target.parentElement.classList.add('focused');
+        });
+        
+        input.addEventListener('blur', (e) => {
+            if (!e.target.value) {
+                e.target.parentElement.classList.remove('focused');
+            }
+        });
+        
+        // Add input validation feedback
+        input.addEventListener('input', (e) => {
+            if (e.target.value) {
+                e.target.style.borderColor = '#28a745';
+            } else {
+                e.target.style.borderColor = '#e9ecef';
+            }
+        });
+    });
+}
+
+// Smooth reveal animations
+function initializeScrollAnimations() {
+    const revealElements = document.querySelectorAll('.service-card, .benefit-item, .testimonial-card');
+    
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                entry.target.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        revealObserver.observe(el);
+    });
+}
+
+// Initialize scroll animations
+document.addEventListener('DOMContentLoaded', initializeScrollAnimations);
+
+// Error handling
+window.addEventListener('error', (e) => {
+    console.error('JavaScript Error:', e.error);
+    // Could send error to analytics or logging service
+});
+
+// Performance monitoring
+window.addEventListener('load', () => {
+    // Measure page load time
+    const loadTime = performance.now();
+    console.log(`Page loaded in ${loadTime}ms`);
+    
+    // Track page load performance
+    trackEvent('Performance', 'PageLoad', Math.round(loadTime));
+});
+
+// Accessibility enhancements
+function enhanceAccessibility() {
+    // Add skip link for keyboard navigation
+    const skipLink = document.createElement('a');
+    skipLink.href = '#main-content';
+    skipLink.textContent = 'Pular para o conteúdo principal';
+    skipLink.style.cssText = `
+        position: absolute;
+        top: -40px;
+        left: 6px;
+        background: #d92828;
+        color: white;
+        padding: 8px;
+        text-decoration: none;
+        border-radius: 4px;
+        z-index: 10000;
+        transition: top 0.3s;
+    `;
+    
+    skipLink.addEventListener('focus', () => {
+        skipLink.style.top = '6px';
+    });
+    
+    skipLink.addEventListener('blur', () => {
+        skipLink.style.top = '-40px';
+    });
+    
+    document.body.insertBefore(skipLink, document.body.firstChild);
+}
+
+// Initialize accessibility enhancements
+document.addEventListener('DOMContentLoaded', enhanceAccessibility);

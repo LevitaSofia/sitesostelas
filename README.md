@@ -1,47 +1,109 @@
-# SOS Telas de Proteção - Site Institucional
+# 🛡️ SOS Telas de Proteção - Site Institucional
 
-Site institucional "One Page" para a empresa SOS Telas de Proteção, desenvolvido com foco em conversão e geração de orçamentos qualificados via WhatsApp.
+Site institucional completo para a empresa SOS Telas de Proteção, desenvolvido com foco em conversão via WhatsApp, SEO local e experiência do usuário otimizada.
 
 ## 🎯 Objetivo
 
-Gerar orçamentos qualificados através de um site profissional que transmite segurança e confiança, apresentando de forma clara os serviços e a qualidade do trabalho da empresa.
+Gerar orçamentos qualificados através de um site profissional que transmite segurança e confiança, apresentando de forma clara os serviços e a qualidade do trabalho da empresa, com foco na conversão via WhatsApp.
 
-## 🚀 Características
+## ✨ Características Principais
 
-- **Design Responsivo**: Funciona perfeitamente em celulares, tablets e computadores
-- **Otimizado para Conversão**: Múltiplos CTAs direcionando para WhatsApp
-- **SEO Otimizado**: Meta tags e estrutura otimizada para busca orgânica
-- **Performance**: Carregamento rápido e otimizado
-- **Acessibilidade**: Navegação por teclado e leitores de tela
+### 🎨 **Design & Identidade**
+- **Logo atualizado**: SOS Telas de Proteção com identidade visual moderna
+- **Paleta de cores**: Vermelho (#d92828), Preto (#000000), Branco (#ffffff)
+- **Tipografia**: Inter (texto) + Poppins (títulos) - Google Fonts
+- **Layout**: Clean, moderno e profissional
 
-## 📱 Funcionalidades
+### 📱 **Responsividade**
+- **Mobile-first**: Design otimizado para dispositivos móveis
+- **Breakpoints**: Desktop, tablet e mobile
+- **Navegação**: Menu hamburger responsivo
+- **Performance**: Carregamento otimizado
 
-### Navegação
-- Menu responsivo com hamburger em dispositivos móveis
-- Navegação suave entre seções
-- Botão flutuante do WhatsApp sempre visível
+### 🚀 **Funcionalidades**
+- **WhatsApp Integration**: Botões e formulário integrados
+- **FAQ Interativo**: Perguntas frequentes com toggle
+- **Animações**: Scroll reveal e transições suaves
+- **PWA Ready**: Service Worker e manifest.json
 
-### Seções do Site
-1. **Header**: Logo, menu de navegação e CTA principal
-2. **Hero Section**: Apresentação principal com CTA destacado
-3. **Serviços**: 4 categorias de serviços com ícones
-4. **Diferenciais**: 5 pontos fortes da empresa
-5. **Galeria**: Projetos realizados com abas interativas
-6. **Contato**: Formulário + informações de contato
-7. **Footer**: Links e redes sociais
+## 📋 Estrutura do Site (One Page)
 
-### Interatividade
-- Galeria com abas clicáveis (Sacadas, Janelas, Escadas, Piscinas)
-- Formulário de contato integrado com WhatsApp
-- Animações suaves e efeitos visuais
-- Validação de formulário em tempo real
+### 🏠 **Header**
+- Logo SOS Telas de Proteção
+- Menu de navegação (Início, Serviços, Benefícios, Sobre, Depoimentos, Contato)
+- Botão WhatsApp destacado
 
-## 🎨 Identidade Visual
+### 🎯 **Hero Section**
+- Título impactante: "A segurança de quem você ama não tem preço"
+- Subtítulo com proposta de valor
+- Botões CTA: WhatsApp + Telefone
+- Imagem principal otimizada
 
-- **Cores Principais**: Laranja (#ff6b35), Preto (#2c3e50), Branco (#ffffff)
-- **Fontes**: Montserrat (texto) e Poppins (títulos)
-- **Estilo**: Design limpo, moderno e profissional
-- **Gradientes**: Efeitos visuais modernos
+### 🛠️ **Serviços**
+- **Telas para Apartamentos**: Medição rápida, materiais resistentes
+- **Telas para Sacadas**: Proteção total, materiais certificados
+- **Telas para Pets**: Específicas para animais, resistência extra
+- **Manutenção/Substituição**: Reparo, manutenção preventiva
+
+### ✅ **Benefícios**
+- Segurança para crianças e pets (Proteção 24/7)
+- Material de alta resistência (Materiais certificados)
+- Equipe especializada (Equipe experiente)
+- Garantia de instalação (Garantia total)
+
+### 👥 **Sobre Nós**
+- História da empresa
+- Área de atendimento (Ribeirão Preto e região)
+- Compromisso com segurança
+
+### 💬 **Depoimentos**
+- 3 depoimentos de clientes reais
+- Sistema de estrelas
+- Localização dos clientes
+
+### ❓ **FAQ**
+- 5 perguntas frequentes sobre:
+  - Tempo de instalação
+  - Durabilidade do material
+  - Necessidade de manutenção
+  - Garantia
+  - Área de atendimento
+
+### 📞 **Contato**
+- Destaque para telefones: (16) 3024-7057 / 99102-0273
+- Botão WhatsApp grande
+- Formulário integrado com WhatsApp
+- Informações de horário e localização
+
+### 🔗 **Footer**
+- Logo e informações de contato
+- Links rápidos
+- CNPJ: 23.249.407/0001-52
+
+## 📞 Informações de Contato
+
+- **WhatsApp**: (16) 99102-0273
+- **Telefone Fixo**: (16) 3024-7057
+- **Área de Atendimento**: Ribeirão Preto e Região
+- **CNPJ**: 23.249.407/0001-52
+
+## 🔍 SEO Local Otimizado
+
+### **Meta Tags**
+- Title: "Redes de Proteção em Ribeirão Preto | SOS Telas de Proteção"
+- Description: Otimizada para busca local
+- Keywords: Foco em termos locais
+
+### **Dados Estruturados**
+- LocalBusiness schema
+- Informações de contato
+- Área de atendimento
+- Horários de funcionamento
+
+### **Conteúdo Otimizado**
+- H1: "A segurança de quem você ama não tem preço"
+- Textos com palavras-chave locais
+- Alt text em todas as imagens
 
 ## 📁 Estrutura de Arquivos
 
@@ -49,94 +111,122 @@ Gerar orçamentos qualificados através de um site profissional que transmite se
 sosredesdeprotecahtml/
 ├── index.html          # Página principal
 ├── styles.css          # Estilos CSS
-├── script.js           # Funcionalidades JavaScript
-└── README.md           # Documentação
+├── script.js           # JavaScript
+├── manifest.json       # PWA manifest
+├── sw.js              # Service Worker
+├── README.md          # Documentação
+└── assets/            # Imagens e ícones (a criar)
+    ├── logo.png
+    ├── icon-192.png
+    ├── icon-512.png
+    └── favicon.ico
 ```
 
-## 🔧 Personalização
+## 🚀 Como Usar
 
-### Alterar Informações de Contato
-1. **WhatsApp**: Substitua `5511999999999` por seu número real
-2. **Instagram**: Altere `@sostelasdeprotecao` por seu usuário real
-3. **Área de Atendimento**: Modifique conforme sua região
+### **1. Desenvolvimento Local**
+```bash
+# Clone ou baixe os arquivos
+# Abra index.html no navegador
+# Ou use um servidor local:
+python -m http.server 8000
+# Acesse: http://localhost:8000
+```
 
-### Alterar Imagens
-- Substitua as URLs das imagens do Unsplash por suas próprias fotos
-- Recomendado: Imagens em alta qualidade (mínimo 1200px de largura)
-- Formato: JPG ou PNG otimizados
+### **2. Deploy em Produção**
 
-### Personalizar Cores
-- Edite as variáveis CSS no arquivo `styles.css`
-- Localize `:root` para alterar a paleta de cores
+#### **Opção 1: Netlify (Recomendado)**
+1. Faça upload dos arquivos para o Netlify
+2. Configure domínio personalizado
+3. Ative HTTPS
 
-## 📱 Responsividade
+#### **Opção 2: Vercel**
+1. Conecte repositório Git
+2. Deploy automático
+3. Configuração de domínio
 
-O site foi desenvolvido com mobile-first approach:
-
-- **Desktop**: Layout em grid com múltiplas colunas
-- **Tablet**: Adaptação automática para telas médias
-- **Mobile**: Layout em coluna única, menu hamburger
+#### **Opção 3: GitHub Pages**
+1. Upload para repositório GitHub
+2. Ative GitHub Pages
+3. Configure domínio personalizado
 
 ## ⚡ Performance
 
-### Otimizações Implementadas
-- Lazy loading para imagens
-- CSS e JavaScript minificados (recomendado para produção)
-- Fontes otimizadas via Google Fonts
-- Debounce em eventos de scroll
+### **Otimizações Implementadas**
+- **CSS**: Variáveis CSS, flexbox/grid
+- **JavaScript**: Debounce, lazy loading
+- **Imagens**: Lazy loading, WebP (recomendado)
+- **Fonts**: Preconnect, display: swap
+- **Service Worker**: Cache estratégico
 
-### Métricas Recomendadas
+### **Métricas Esperadas**
 - **Lighthouse Score**: 90+ em todas as categorias
 - **Core Web Vitals**: Dentro dos parâmetros do Google
 - **Carregamento**: < 3 segundos
 
-## 🔍 SEO
+## 🎯 Conversão & UX
 
-### Meta Tags Implementadas
-- Title otimizado com palavra-chave principal
-- Description atrativa com call-to-action
-- Keywords relevantes
-- Open Graph para redes sociais
+### **CTAs Otimizados**
+- Botão WhatsApp fixo no header
+- Botão WhatsApp flutuante (mobile)
+- Múltiplos CTAs na página
+- Formulário integrado com WhatsApp
 
-### Estrutura Semântica
-- Tags HTML5 semânticas (header, section, article, footer)
-- Hierarquia de cabeçalhos (H1, H2, H3)
-- Alt text em todas as imagens
+### **Prova Social**
+- Depoimentos de clientes
+- Sistema de estrelas
+- Informações de localização
 
-## 📊 Analytics e Tracking
+### **Acessibilidade**
+- Navegação por teclado
+- Contraste adequado
+- Alt text em imagens
+- Skip links
 
-### Eventos Rastreados
+## 🔧 Personalização
+
+### **Alterar Informações**
+1. **Telefones**: Substituir em index.html
+2. **Área de atendimento**: Modificar conforme região
+3. **Imagens**: Seguir guia em IMAGENS_REAIS.md
+4. **Cores**: Editar variáveis CSS
+
+### **Adicionar Conteúdo**
+- **Novos serviços**: Adicionar cards na seção serviços
+- **Mais depoimentos**: Expandir grid de depoimentos
+- **FAQ adicional**: Adicionar itens na lista FAQ
+
+## 📊 Analytics & Tracking
+
+### **Eventos Rastreados**
 - Cliques em CTAs
 - Abertura do WhatsApp
 - Preenchimento do formulário
 - Visualização de seções
 
-### Integração Recomendada
+### **Integração Recomendada**
 - Google Analytics 4
 - Google Tag Manager
 - Facebook Pixel (para anúncios)
 
-## 🚀 Deploy
+## 🛠️ Manutenção
 
-### Opções de Hospedagem
-1. **Netlify**: Deploy automático via Git
-2. **Vercel**: Ideal para sites estáticos
-3. **GitHub Pages**: Gratuito para repositórios públicos
-4. **Hospedagem Tradicional**: Upload via FTP
+### **Atualizações Regulares**
+- Revisar informações de contato
+- Atualizar depoimentos
+- Verificar links externos
+- Monitorar performance
 
-### Configurações de Produção
-1. Comprimir CSS e JavaScript
-2. Otimizar imagens (WebP recomendado)
-3. Configurar SSL/HTTPS
-4. Configurar domínio personalizado
+### **Backup**
+- Fazer backup regular dos arquivos
+- Versionar mudanças importantes
+- Documentar alterações
 
 ## 📞 Suporte
 
-Para dúvidas ou personalizações adicionais:
-
-- **WhatsApp**: [Seu número]
-- **Email**: [Seu email]
-- **Instagram**: [Seu perfil]
+Para dúvidas ou suporte técnico:
+- **WhatsApp**: (16) 99102-0273
+- **Email**: contato@sostelasdeprotecao.com.br
 
 ## 📄 Licença
 
@@ -144,4 +234,4 @@ Este projeto foi desenvolvido exclusivamente para SOS Telas de Proteção. Todos
 
 ---
 
-**Desenvolvido com ❤️ para maximizar conversões e gerar mais orçamentos!**
+**🛡️ Desenvolvido com foco em segurança, conversão e experiência do usuário!**
