@@ -1,0 +1,54 @@
+{
+  "name": "SOS Telas de Proteção",
+  "short_name": "SOS Telas",
+  "description": "Instalação de telas de proteção para janelas e sacadas em Ribeirão Preto. Segurança para crianças e pets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d92828",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "utilities"],
+  "lang": "pt-BR",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Fale conosco via WhatsApp",
+      "url": "/#contato",
+      "icons": [
+        {
+          "src": "whatsapp-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Serviços",
+      "short_name": "Serviços",
+      "description": "Conheça nossos serviços",
+      "url": "/#servicos",
+      "icons": [
+        {
+          "src": "services-icon.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
