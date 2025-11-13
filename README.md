@@ -14,29 +14,38 @@ Gerar orçamentos qualificados através de um site profissional que transmite se
 - **Tipografia**: Inter (texto) + Poppins (títulos) - Google Fonts
 - **Layout**: Clean, moderno e profissional
 
-### 📱 **Responsividade**
-- **Mobile-first**: Design otimizado para dispositivos móveis
-- **Breakpoints**: Desktop, tablet e mobile
-- **Navegação**: Menu hamburger responsivo
-- **Performance**: Carregamento otimizado
+### 🎬 **Seção de Vídeos (NOVO!)**
+- **4 vídeos demonstrativos** dos trabalhos realizados
+- **Bordas animadas** com gradientes coloridos em movimento
+- **Efeitos 3D** com transformações e sombras dinâmicas
+- **Player HTML5 nativo** com controles personalizados
+- **Botão play overlay** que aparece no hover
+- **Carregamento otimizado** com preload metadata
 
-### 🚀 **Funcionalidades**
-- **WhatsApp Integration**: Botões e formulário integrados
-- **FAQ Interativo**: Perguntas frequentes com toggle
-- **Animações**: Scroll reveal e transições suaves
-- **PWA Ready**: Service Worker e manifest.json
+### 📱 **Contatos Atualizados**
+- **WhatsApp Principal:** (16) 99102-0273
+- **WhatsApp Secundário:** (16) 99161-2845
+- **Formulário inteligente** com seleção de WhatsApp
+- **Botões de ação** otimizados para conversão
+
+### 🚀 **Performance Premium**
+- **Animações CSS avançadas** com cubic-bezier
+- **Transformações 3D** e efeitos de perspective
+- **Progressive Web App (PWA)** ready
+- **Service Worker** para cache offline
+- **Lazy loading** de imagens e vídeos
 
 ## 📋 Estrutura do Site (One Page)
 
 ### 🏠 **Header**
 - Logo SOS Telas de Proteção
-- Menu de navegação (Início, Serviços, Benefícios, Sobre, Depoimentos, Contato)
+- Menu de navegação atualizado (incluindo "Trabalhos")
 - Botão WhatsApp destacado
 
 ### 🎯 **Hero Section**
 - Título impactante: "A segurança de quem você ama não tem preço"
 - Subtítulo com proposta de valor
-- Botões CTA: WhatsApp + Telefone
+- Botões CTA: WhatsApp + Telefone (números atualizados)
 - Imagem principal otimizada
 
 ### 🛠️ **Serviços**
@@ -56,182 +65,254 @@ Gerar orçamentos qualificados através de um site profissional que transmite se
 - Área de atendimento (Ribeirão Preto e região)
 - Compromisso com segurança
 
+### 🎬 **Trabalhos (SEÇÃO NOVA!)**
+- **VIDEO01.mp4**: Instalação em Apartamento
+- **VIDEO02.mp4**: Proteção para Sacadas
+- **VIDEO03.mp4**: Telas para Pets
+- **VIDEO04.mp4**: Acabamento Profissional
+- Grid responsivo com animações de entrada
+- Bordas com gradiente animado em loop
+- Efeitos hover com transformações 3D
+
 ### 💬 **Depoimentos**
 - 3 depoimentos de clientes reais
 - Sistema de estrelas
 - Localização dos clientes
 
 ### ❓ **FAQ**
-- 5 perguntas frequentes sobre:
-  - Tempo de instalação
-  - Durabilidade do material
-  - Necessidade de manutenção
-  - Garantia
-  - Área de atendimento
+- 5 perguntas frequentes interativas
+- Animações de abertura/fechamento
 
 ### 📞 **Contato**
-- Destaque para telefones: (16) 3024-7057 / 99102-0273
-- Botão WhatsApp grande
-- Formulário integrado com WhatsApp
-- Informações de horário e localização
+- **Dois botões WhatsApp** com cores distintas
+- **Formulário com seleção** de qual WhatsApp usar
+- Informações de horário e localização atualizadas
 
 ### 🔗 **Footer**
-- Logo e informações de contato
-- Links rápidos
+- Logo e informações de contato atualizadas
+- Links rápidos incluindo "Trabalhos"
 - CNPJ: 23.249.407/0001-52
 
-## 📞 Informações de Contato
+## 📞 Informações de Contato Atualizadas
 
-- **WhatsApp**: (16) 99102-0273
-- **Telefone Fixo**: (16) 3024-7057
+- **WhatsApp 1**: (16) 99102-0273
+- **WhatsApp 2**: (16) 99161-2845
 - **Área de Atendimento**: Ribeirão Preto e Região
+- **Horário**: Segunda a Sexta: 8h às 18h | Sábado: 8h às 12h
 - **CNPJ**: 23.249.407/0001-52
+
+## 🎨 Efeitos Visuais Avançados
+
+### **Bordas dos Vídeos**
+```css
+/* Gradiente animado */
+background: linear-gradient(45deg, #d92828, #ff6b6b, #4ecdc4, #d92828);
+background-size: 400% 400%;
+animation: gradientShift 6s ease infinite;
+
+/* Transformações 3D */
+transform: translateY(-10px) scale(1.03) rotateY(2deg);
+box-shadow: 0 20px 40px rgba(217, 40, 40, 0.2);
+```
+
+### **Animações CSS**
+- **Keyframes personalizados** para gradientes
+- **Cubic-bezier timing** para movimentos naturais
+- **Transform 3D** com perspective
+- **Múltiplas sombras** para profundidade
 
 ## 🔍 SEO Local Otimizado
 
-### **Meta Tags**
+### **Meta Tags Atualizadas**
 - Title: "Redes de Proteção em Ribeirão Preto | SOS Telas de Proteção"
-- Description: Otimizada para busca local
+- Description: Inclui novos números de WhatsApp
 - Keywords: Foco em termos locais
 
 ### **Dados Estruturados**
-- LocalBusiness schema
-- Informações de contato
-- Área de atendimento
-- Horários de funcionamento
-
-### **Conteúdo Otimizado**
-- H1: "A segurança de quem você ama não tem preço"
-- Textos com palavras-chave locais
-- Alt text em todas as imagens
+- LocalBusiness schema com telefones atualizados
+- Array de números de telefone
+- Informações de contato múltiplas
 
 ## 📁 Estrutura de Arquivos
 
 ```
-sosredesdeprotecahtml/
-├── index.html          # Página principal
-├── styles.css          # Estilos CSS
-├── script.js           # JavaScript
+SITE SOS TELAS/
+├── index.html          # Página principal (ATUALIZADA)
+├── styles.css          # Estilos CSS (NOVOS EFEITOS)
+├── script.js           # JavaScript (MELHORADO)
 ├── manifest.json       # PWA manifest
 ├── sw.js              # Service Worker
-├── README.md          # Documentação
-└── assets/            # Imagens e ícones (a criar)
-    ├── logo.png
-    ├── icon-192.png
-    ├── icon-512.png
-    └── favicon.ico
+├── .gitignore         # Git ignore (NOVO)
+├── README.md          # Esta documentação
+├── VIDEOS/            # Pasta de vídeos (NOVA)
+│   ├── VIDEO01.mp4    # Instalação em Apartamento
+│   ├── VIDEO02.mp4    # Proteção para Sacadas
+│   ├── VIDEO03.mp4    # Telas para Pets
+│   └── VIDEO04.mp4    # Acabamento Profissional
+└── docs/              # Documentação adicional
+    ├── ALTERACOES_REALIZADAS.md
+    ├── DEPLOY.md
+    ├── IMAGENS_REAIS.md
+    └── PERSONALIZACAO.md
 ```
 
 ## 🚀 Como Usar
 
 ### **1. Desenvolvimento Local**
 ```bash
-# Clone ou baixe os arquivos
-# Abra index.html no navegador
-# Ou use um servidor local:
+# Clone o repositório
+git clone https://github.com/LevitaSofia/sitesostelas.git
+
+# Entre na pasta
+cd sitesostelas
+
+# Inicie servidor local
 python -m http.server 8000
+
 # Acesse: http://localhost:8000
 ```
 
 ### **2. Deploy em Produção**
 
-#### **Opção 1: Netlify (Recomendado)**
-1. Faça upload dos arquivos para o Netlify
-2. Configure domínio personalizado
-3. Ative HTTPS
+#### **GitHub Pages (Configurado)**
+- Repository: https://github.com/LevitaSofia/sitesostelas
+- Deploy automático via GitHub Actions
+- URL: https://levitasofia.github.io/sitesostelas/
 
-#### **Opção 2: Vercel**
-1. Conecte repositório Git
-2. Deploy automático
-3. Configuração de domínio
+#### **Outros Hostings**
+- **Netlify**: Drag & drop dos arquivos
+- **Vercel**: Conectar repositório Git
+- **Hospedagem tradicional**: Upload via FTP
 
-#### **Opção 3: GitHub Pages**
-1. Upload para repositório GitHub
-2. Ative GitHub Pages
-3. Configure domínio personalizado
+## ⚡ Performance & Otimizações
 
-## ⚡ Performance
+### **Carregamento de Vídeos**
+```html
+<video controls preload="metadata">
+  <source src="VIDEOS/VIDEO01.mp4" type="video/mp4">
+</video>
+```
 
-### **Otimizações Implementadas**
-- **CSS**: Variáveis CSS, flexbox/grid
-- **JavaScript**: Debounce, lazy loading
-- **Imagens**: Lazy loading, WebP (recomendado)
-- **Fonts**: Preconnect, display: swap
-- **Service Worker**: Cache estratégico
+### **CSS Animations**
+- **GPU Acceleration**: transform3d e will-change
+- **Debounced Scroll**: Performance otimizada
+- **Intersection Observer**: Animações sob demanda
 
-### **Métricas Esperadas**
-- **Lighthouse Score**: 90+ em todas as categorias
-- **Core Web Vitals**: Dentro dos parâmetros do Google
-- **Carregamento**: < 3 segundos
+### **JavaScript ES6+**
+- **Arrow functions** para melhor performance
+- **Template literals** para strings dinâmicas
+- **Destructuring** para código limpo
 
-## 🎯 Conversão & UX
+## 🎯 Conversão & UX Melhoradas
 
-### **CTAs Otimizados**
-- Botão WhatsApp fixo no header
-- Botão WhatsApp flutuante (mobile)
-- Múltiplos CTAs na página
-- Formulário integrado com WhatsApp
+### **CTAs Inteligentes**
+- **Seleção de WhatsApp** no formulário
+- **Dois botões WhatsApp** com cores diferentes
+- **Mensagens pré-formatadas** personalizadas
+- **Tracking de eventos** para analytics
 
-### **Prova Social**
-- Depoimentos de clientes
-- Sistema de estrelas
-- Informações de localização
+### **Vídeos Como Prova Social**
+- **Demonstração visual** do trabalho
+- **Qualidade profissional** evidente
+- **Credibilidade aumentada** significativamente
 
-### **Acessibilidade**
-- Navegação por teclado
-- Contraste adequado
-- Alt text em imagens
-- Skip links
+## 🔧 Personalização Avançada
 
-## 🔧 Personalização
+### **Cores dos Vídeos**
+```css
+:root {
+  --primary-red: #d92828;
+  --secondary-teal: #4ecdc4;
+  --gradient-pink: #ff6b6b;
+}
+```
 
-### **Alterar Informações**
-1. **Telefones**: Substituir em index.html
-2. **Área de atendimento**: Modificar conforme região
-3. **Imagens**: Seguir guia em IMAGENS_REAIS.md
-4. **Cores**: Editar variáveis CSS
+### **Velocidade das Animações**
+```css
+.video-card {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+```
 
-### **Adicionar Conteúdo**
-- **Novos serviços**: Adicionar cards na seção serviços
-- **Mais depoimentos**: Expandir grid de depoimentos
-- **FAQ adicional**: Adicionar itens na lista FAQ
+## 📊 Analytics & Tracking Implementados
 
-## 📊 Analytics & Tracking
+### **Eventos JavaScript**
+- Cliques em vídeos
+- Seleção de WhatsApp no formulário
+- Tempo de visualização dos vídeos
+- Interações com botões
 
-### **Eventos Rastreados**
-- Cliques em CTAs
-- Abertura do WhatsApp
-- Preenchimento do formulário
-- Visualização de seções
+### **Google Analytics Ready**
+```javascript
+// Tracking de eventos implementado
+trackEvent('Video', 'Play', 'VIDEO01.mp4');
+trackEvent('WhatsApp', 'Select', 'Number2');
+```
 
-### **Integração Recomendada**
-- Google Analytics 4
-- Google Tag Manager
-- Facebook Pixel (para anúncios)
+## 🛠️ Tecnologias Utilizadas
 
-## 🛠️ Manutenção
+- **HTML5**: Semântico com video tags
+- **CSS3**: Animaciones avançadas, Grid/Flexbox
+- **JavaScript ES6+**: Async/await, Intersection Observer
+- **PWA**: Service Worker + Manifest
+- **Git**: Controle de versão
+- **GitHub**: Hospedagem e versionamento
 
-### **Atualizações Regulares**
-- Revisar informações de contato
-- Atualizar depoimentos
-- Verificar links externos
-- Monitorar performance
+## 📈 Atualizações da Versão 2.0
 
-### **Backup**
-- Fazer backup regular dos arquivos
-- Versionar mudanças importantes
-- Documentar alterações
+### **🎬 Seção de Vídeos**
+- ✅ Grid responsivo com 4 vídeos
+- ✅ Bordas animadas com gradientes
+- ✅ Efeitos hover 3D
+- ✅ Player nativo otimizado
 
-## 📞 Suporte
+### **📱 Contatos Melhorados**
+- ✅ Dois números WhatsApp
+- ✅ Formulário com seleção
+- ✅ Botões com cores diferentes
+- ✅ Links diretos atualizados
 
-Para dúvidas ou suporte técnico:
-- **WhatsApp**: (16) 99102-0273
-- **Email**: contato@sostelasdeprotecao.com.br
+### **🎨 Design Premium**
+- ✅ Animações CSS avançadas
+- ✅ Transformações 3D
+- ✅ Múltiplas sombras
+- ✅ Efeitos de profundidade
+
+### **⚡ Performance**
+- ✅ Carregamento otimizado
+- ✅ Lazy loading implementado
+- ✅ Animações GPU-accelerated
+- ✅ Code splitting preparado
+
+## 🔄 Controle de Versão
+
+```bash
+# Histórico de commits
+git log --oneline
+
+# Última atualização
+feat: Implementações iniciais do site SOS Telas de Proteção
+- ✅ Seção de vídeos com 4 vídeos dos trabalhos
+- ✅ Bordas animadas com gradientes nos vídeos  
+- ✅ Contatos atualizados para (16) 99102-0273 e 99161-2845
+- ✅ Formulário com seleção de WhatsApp
+- ✅ Design responsivo completo
+- ✅ Animações CSS avançadas
+```
+
+## 📞 Suporte Técnico
+
+Para dúvidas ou suporte:
+- **WhatsApp Técnico**: (16) 99102-0273
+- **WhatsApp Comercial**: (16) 99161-2845
+- **Repository**: https://github.com/LevitaSofia/sitesostelas
 
 ## 📄 Licença
 
-Este projeto foi desenvolvido exclusivamente para SOS Telas de Proteção. Todos os direitos reservados.
+Este projeto foi desenvolvido exclusivamente para **SOS Telas de Proteção**. Todos os direitos reservados.
 
 ---
 
-**🛡️ Desenvolvido com foco em segurança, conversão e experiência do usuário!**
+**🛡️ Versão 2.0 - Desenvolvida com foco em conversão, vídeos e experiência premium!**
+
+**🚀 Última atualização: Novembro 2025**
